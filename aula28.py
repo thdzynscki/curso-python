@@ -17,7 +17,11 @@ Se nada for digitado em nome ou idade:
 nome = input('Digite o seu nome: ')
 idade = input('Digite sua idade: ')
 
-    if' ' in nome:
+if nome and idade:
+    print(f'Seu nome é {nome}')
+    print(f'Seu nome invertido é {nome[::-1]}')
+
+    if' 'in nome:
         print('Seu nome contém espaços')
     else:
         print('Seu nome NÃO contém espaços')
